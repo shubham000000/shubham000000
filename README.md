@@ -12,6 +12,18 @@ From 2023 to 2026 I worked as a Machine Learning Engineer (Researcher) at the Re
 
 ### Selected work
 
+**Korean Labor RAG** · [live demo](https://korean-labor-rag-six.vercel.app) · [code](https://github.com/shubham000000/korean-labor-rag)<br>
+A Korean–English assistant that answers questions about Korean employment law (근로기준법, 연차, 퇴직금) with citations. I compared two embedding models, two chunking strategies and vector, BM25, hybrid and reranked retrieval on a 38-question bilingual test set. The best setup reaches 87% hit@1 and 95% hit@5. Tests, CI and Docker included.<br>
+`Python` `FastAPI` `Supabase pgvector` `bge-m3` `Gemini` `Docker`
+
+**Konglish Battle** · [play it](https://konglishbattle.vercel.app) · [code](https://github.com/shubham000000/konglish_battle)<br>
+A live room quiz. Players scan a QR code and race to match Konglish words to real English, and a big-screen leaderboard updates in real time. Answers are checked on the server in Postgres functions.<br>
+`JavaScript` `Supabase Realtime` `PostgreSQL` `Vercel`
+
+**Recipe API** · [code](https://github.com/shubham000000/recipe-app-api)<br>
+A REST API with token auth, filtering, image upload and Swagger docs. It is tested in CI and deployable behind Nginx with Docker Compose.<br>
+`Django REST Framework` `PostgreSQL` `Docker`
+
 **연차의신: annual-leave optimizer** · [live on the App Store](https://apps.apple.com/kr/app/id6808109673)<br>
 An iOS app that plans annual leave around Korean public holidays to get the most consecutive days off. Its TypeScript optimizer is validated against a Python reference implementation. Other features: a home-screen widget, calendar export, local reminders and shared family planning.<br>
 `React Native (Expo)` `TypeScript` `SwiftUI WidgetKit` `Python`
@@ -29,16 +41,13 @@ Prediction models built from tabular clinical and imaging-derived data. The work
 A web app embedded in a client's internal mobile app. It replaced manual Excel uploads with a live database sync of 33K+ records and added role-based admin and employee views, plus analytics comparing results year over year.<br>
 `React` `PWA`
 
-**ML pipeline refactor**<br>
-Turned a notebook-based prediction pipeline into a structured, multi-module Python project that is reproducible and easy to extend.<br>
-`Python` `scikit-learn`
-
 ---
 
 ### Tools I use
 
 - **ML:** Python · PyTorch · scikit-learn · pandas · OpenCV · SHAP
-- **Backend:** FastAPI · Flask · Django · MySQL · Docker · AWS (EC2, Nginx)
+- **LLM and RAG:** embeddings · pgvector · BM25 and hybrid search · reranking · retrieval evaluation
+- **Backend:** FastAPI · Django REST Framework · Flask · PostgreSQL · Supabase · MySQL · Docker · AWS (EC2, Nginx)
 - **Frontend and mobile:** React · React Native (Expo) · TypeScript
 
 ### Education
